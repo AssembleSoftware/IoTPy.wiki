@@ -21,6 +21,6 @@ An agent is either asleep (inactive) or awake (active). An agent sleeps until it
 
 An agent can read, write and subscribe to the same stream. An agent may subscribe to a stream without reading the stream's values; for example the agent may subscribe to a clock stream so that the agent is woken up whenever the clock stream has a new value. Likewise, an agent may read a stream without subscribing to it: the agent reads such streams when it is woken up by a stream to which it has subscribed.
 
-The most recent values of a stream are stored either in a fixed-size list or a NumPy array called "recent." Agents treat a stream as unbounded; later we describe the memory management that allows agents to treat fixed-size data structures as unbounded. Associated with a stream is a parameter called num_in_memory. The most recent num_in_memory elements of a stream are stored in main memory and earlier elements are either discarded or stored in files.
+The most recent values of a stream are stored either in a fixed-size list or a NumPy array called "recent." Associated with a stream is a parameter called num_in_memory. The most recent num_in_memory elements of a stream are stored in main memory and earlier elements are either discarded or stored in files. Agents operate on streams as though the streams are of unbounded length. Later we describe the memory management that allows agents to treat fixed-size data structures as unbounded. 
 
 
