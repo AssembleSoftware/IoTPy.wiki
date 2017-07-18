@@ -8,3 +8,5 @@ IoTPY offers
 (1) ways to adapt the wealth of software that operates on non-streaming data structures to obtain modules that operates on endless data streams,
 (2) mechanisms to build streaming applications by assembling data-streaming modules, and 
 (3) ways to execute an assembly on a single process or easily partition an assembly to run across multiple processes.
+
+The package is being developed by K. Mani Chandy and others who are, or were, undergraduates at Caltech including Rahul Bachal and Ker Lee Yap. Rahul Bachal's Bachelors thesis is available from this site.
