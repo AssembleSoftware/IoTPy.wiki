@@ -1,4 +1,4 @@
-Each source, such as the program that obtains data from a sensor, runs in its own thread. The thread reads data from a source and appends the data to a stream. A source thread must be started (thread.start()). Sources may execute forever, but source threads can also be joined.
+Each source, such as the program that obtains data from a sensor, runs in its own thread. The thread reads data from an external device, such as a sensor, and appends the data to a stream. A source thread must be started (thread.start()). Sources may execute forever, but source threads can also be joined.
 
 Agent execution is managed by a compute engine which runs in its own thread. The compute engine can be started (compute_engine.start()) and stopped (compute_engine.stop()). Usually, the compute engine executes forever and is not stopped.
 
